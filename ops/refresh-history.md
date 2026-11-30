@@ -120,3 +120,4 @@ Format: `<UTC timestamp>  <status>  <run label>  (<trigger>)`
 2026-11-28T11:59:41Z  success  run 99  (schedule)
 2026-11-29T12:05:40Z  success  run 100  (schedule)
 2026-11-30T13:42:42Z  success  run 101  (schedule)
+2026-11-30T16:10:23Z  success  discovery run 17  (schedule)
